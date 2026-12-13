@@ -1,6 +1,11 @@
 # genai-lab-ts
 Experimental Generative AI app lab built with Next.js, React, TypeScript, Vercel AI SDK, Zod, Node, and DevSecOps Git hooks.
 
+> **このリポジトリは移動しました(2026-12-13)。** 以降の開発は
+> [`from-genai-to-agentic-ai`](https://github.com/Fukuchan77/from-genai-to-agentic-ai) の
+> [`labs/genai-lab-ts`](https://github.com/Fukuchan77/from-genai-to-agentic-ai/tree/main/labs/genai-lab-ts)
+> で行います。履歴はそのまま引き継がれています。ここへの Issue と PR は受け付けず、このリポジトリは archive します。
+
 生成 AI のスキルを 1 段ずつ積み上げる、初学者向けのハンズオンラボ。1 つの Next.js アプリの上で、LLM の呼び出しから
 承認つきのツール呼び出しまでを順に作る。すべてのテストは API キーとネットワークなしで、決定論的に通る。
 
